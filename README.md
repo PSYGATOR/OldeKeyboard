@@ -18,11 +18,12 @@ Works offline. No AI or internet needed.
    - **2. Switch to Olde Keyboard**
 
 ## Using it
-- Type normally, then tap **📜 Speak Olde** to rewrite the whole text box.
-- **Long-press 📜 Speak Olde** for word swaps only, without the dramatic extras.
+- Type normally, then tap **📜 Olde** in the toolbar to rewrite the whole text box.
+- **Swap words** (next to it) only swaps the words, without the dramatic extras.
 - **Select some text** first to translate only that part.
-- **↺ Undo** puts your original text back.
+- **↶** puts your original text back.
 - **🌐** switches back to your normal keyboard (long-press to pick one).
+- Long-press the top letter row for numbers. Follows your phone's light/dark mode.
 - Tap **⇧** once for one capital letter, or twice for caps lock.
 
 ## Customising

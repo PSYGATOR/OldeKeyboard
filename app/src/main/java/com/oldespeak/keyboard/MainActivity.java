@@ -34,12 +34,13 @@ public class MainActivity extends Activity {
         TextView help = new TextView(this);
         help.setText("1. Turn the keyboard on.\n"
                 + "2. Switch to it.\n"
-                + "3. Type normally, then tap \"📜 Speak Olde\" to rewrite everything you typed "
+                + "3. Type normally, then tap \"📜 Olde\" in the toolbar to rewrite everything you typed "
                 + "into long, fancy olde English.\n\n"
-                + "• Long-press \"📜 Speak Olde\" for word swaps only (no dramatic extras).\n"
+                + "• \"Swap words\" just swaps the words, without the dramatic extras.\n"
                 + "• Select some text first to translate just that part.\n"
-                + "• \"↺ Undo\" brings your original text back.\n"
-                + "• 🌐 switches keyboards (long-press to pick one).");
+                + "• ↶ brings your original text back.\n"
+                + "• 🌐 switches keyboards (long-press to pick one).\n"
+                + "• Long-press the top row for numbers.");
         help.setTextSize(16);
         help.setPadding(0, dp(12), 0, dp(16));
         col.addView(help);
