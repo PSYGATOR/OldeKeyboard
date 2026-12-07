@@ -42,7 +42,11 @@ public class MainActivity extends Activity {
                 + "• 🌐 switches keyboards (long-press to pick one).\n"
                 + "• Long-press the top row for numbers.\n\n"
                 + "Using Samsung Keyboard (or any other)? Select your text, then pick \"Speak Olde\" or "
-                + "\"Olde: swap words\" from the menu that pops up (tap ⋮ if you don't see it).");
+                + "\"Olde: swap words\" from the menu that pops up (tap ⋮ if you don't see it).\n\n"
+                + "If that menu option doesn't show up:\n"
+                + "• Share: select your text, tap Share, pick \"Speak Olde (copy)\", then paste.\n"
+                + "• Quick Settings tile: copy your text, swipe down, tap the \"Speak Olde\" tile, then paste. "
+                + "Add the tile by swiping down twice, tapping ✏️ (or ⋮ → Edit buttons), and dragging Speak Olde in.");
         help.setTextSize(16);
         help.setPadding(0, dp(12), 0, dp(16));
         col.addView(help);

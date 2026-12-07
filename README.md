@@ -31,6 +31,11 @@ Select some text, then pick **Speak Olde** or **Olde: swap words** from the menu
 (next to Copy and Paste; tap ⋮ for more options if you don't see it). The selected text gets
 replaced. In places you can't edit, it copies the olde version instead.
 
+## Backups that work everywhere
+- **Share menu:** select text → Share → **Speak Olde (copy)** → paste.
+- **Quick Settings tile:** copy text → swipe down → tap **Speak Olde** → paste.
+  Add the tile by swiping down twice and tapping the pencil / Edit buttons.
+
 ## Customising
 All the word swaps live in `app/src/main/java/com/oldespeak/keyboard/OldeTranslator.java`:
 - `PHRASES`: multi-word swaps like "i don't know" → "I know not"

@@ -4,4 +4,6 @@
     <string name="subtype_en">English (Olde)</string>
     <string name="process_olde">Speak Olde</string>
     <string name="process_swap">Olde: swap words</string>
+    <string name="share_olde">Speak Olde (copy)</string>
+    <string name="tile_olde">Speak Olde</string>
 </resources>
