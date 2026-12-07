@@ -2,4 +2,6 @@
 <resources>
     <string name="app_name">Olde Keyboard</string>
     <string name="subtype_en">English (Olde)</string>
+    <string name="process_olde">Speak Olde</string>
+    <string name="process_swap">Olde: swap words</string>
 </resources>

@@ -40,7 +40,9 @@ public class MainActivity extends Activity {
                 + "• Select some text first to translate just that part.\n"
                 + "• ↶ brings your original text back.\n"
                 + "• 🌐 switches keyboards (long-press to pick one).\n"
-                + "• Long-press the top row for numbers.");
+                + "• Long-press the top row for numbers.\n\n"
+                + "Using Samsung Keyboard (or any other)? Select your text, then pick \"Speak Olde\" or "
+                + "\"Olde: swap words\" from the menu that pops up (tap ⋮ if you don't see it).");
         help.setTextSize(16);
         help.setPadding(0, dp(12), 0, dp(16));
         col.addView(help);

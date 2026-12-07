@@ -26,6 +26,11 @@ Works offline. No AI or internet needed.
 - Long-press the top letter row for numbers. Follows your phone's light/dark mode.
 - Tap **⇧** once for one capital letter, or twice for caps lock.
 
+## Using it with Samsung Keyboard (or any keyboard)
+Select some text, then pick **Speak Olde** or **Olde: swap words** from the menu that pops up
+(next to Copy and Paste; tap ⋮ for more options if you don't see it). The selected text gets
+replaced. In places you can't edit, it copies the olde version instead.
+
 ## Customising
 All the word swaps live in `app/src/main/java/com/oldespeak/keyboard/OldeTranslator.java`:
 - `PHRASES`: multi-word swaps like "i don't know" → "I know not"
