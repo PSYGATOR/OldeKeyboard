@@ -21,6 +21,82 @@ public final class OldeTranslator {
 
     // ---- 1. Multi-word phrases and contractions (applied in order) ----
     private static final String[][] PHRASES = {
+            // --- longer phrases first ---
+            {"like and subscribe", "bestow thy favour and pledge thy loyalty"},
+            {"what are you talking about", "of what dost thou speak"},
+            {"leave me alone", "trouble me no more"},
+            {"i don't care", "it matters not to me"},
+            {"i dont care", "it matters not to me"},
+            {"i do not care", "it matters not to me"},
+            {"idc", "it matters not to me"},
+            {"you're welcome", "'twas naught"},
+            {"youre welcome", "'twas naught"},
+            {"you are welcome", "'twas naught"},
+            {"no problem", "'twas naught"},
+            {"np", "'twas naught"},
+            {"yw", "'twas naught"},
+            {"i'm sorry", "I beg thy pardon"},
+            {"im sorry", "I beg thy pardon"},
+            {"i am sorry", "I beg thy pardon"},
+            {"see you later", "until we meet again"},
+            {"see you soon", "until we meet again"},
+            {"see ya", "until we meet again"},
+            {"talk to you later", "until we speak anon"},
+            {"ttyl", "until we speak anon"},
+            {"how's it going", "how goeth it"},
+            {"hows it going", "how goeth it"},
+            {"what do you want", "what is it thou desirest"},
+            {"what do you mean", "what meanest thou"},
+            {"who are you", "who art thou"},
+            {"what the heck", "what devilry is this"},
+            {"what the hell", "what devilry is this"},
+            {"wtf", "what devilry is this"},
+            {"on my way", "I am upon my way"},
+            {"omw", "I am upon my way"},
+            {"good night", "sleep thee well"},
+            {"goodnight", "sleep thee well"},
+            {"gn", "sleep thee well"},
+            {"good luck", "may fortune smile upon thee"},
+            {"happy birthday", "many happy returns of the day"},
+            {"good job", "well wrought"},
+            {"nice job", "well wrought"},
+            {"well done", "well wrought"},
+            {"let me know", "send word"},
+            {"never mind", "think no more on it"},
+            {"nevermind", "think no more on it"},
+            {"nvm", "think no more on it"},
+            {"no way", "it cannot be"},
+            {"for real", "in very truth"},
+            {"fr fr", "in very truth"},
+            {"no cap", "upon mine honour"},
+            {"for sure", "assuredly"},
+            {"i agree", "I am of like mind"},
+            {"i guess", "I daresay"},
+            {"i bet", "I wager"},
+            {"excuse me", "pray, pardon me"},
+            {"be quiet", "hold thy peace"},
+            {"calm down", "be at peace"},
+            {"hurry up", "make haste"},
+            {"come on", "come now"},
+            {"get out", "begone from here"},
+            {"be careful", "have a care"},
+            {"oh no", "alas"},
+            {"oh well", "'tis no matter"},
+            {"last night", "yesternight"},
+            {"a long time ago", "long ago"},
+            {"all the time", "ever and always"},
+            {"a little", "a trifle"},
+            {"a bit", "a trifle"},
+            {"kind of", "somewhat"},
+            {"sort of", "somewhat"},
+            {"what time is it", "what hour is it"},
+            {"talk to", "converse with"},
+            {"look at", "behold"},
+            {"rage quit", "flee the field in fury"},
+            {"rage quitted", "fled the field in fury"},
+            {"game over", "the contest is ended"},
+            {"the goat", "the greatest of all the realm"},
+            // --- original list ---
             {"i don't know", "I know not"},
             {"i dont know", "I know not"},
             {"i do not know", "I know not"},
@@ -94,6 +170,25 @@ public final class OldeTranslator {
             {"that's", "that is"},
             {"what's", "what is"},
             {"there's", "there is"},
+            {"shouldn't", "should not"},
+            {"wouldn't", "would not"},
+            {"couldn't", "could not"},
+            {"haven't", "have not"},
+            {"hasn't", "hath not"},
+            {"weren't", "were not"},
+            {"ain't", "is not"},
+            {"aint", "is not"},
+            {"we're", "we are"},
+            {"they're", "they are"},
+            {"we've", "we have"},
+            {"they've", "they have"},
+            {"we'll", "we shall"},
+            {"they'll", "they shall"},
+            {"he's", "he is"},
+            {"she's", "she is"},
+            {"who's", "who is"},
+            {"where's", "where is"},
+            {"how's", "how is"},
             {"gonna", "going to"},
             {"wanna", "wish to"},
             {"gotta", "must"},
@@ -163,6 +258,112 @@ public final class OldeTranslator {
         put("says", "saith");
         put("house", "abode");
         put("sup", "what news");
+
+        // time
+        put("today", "this day"); put("tonight", "this night"); put("tomorrow", "the morrow");
+        put("morning", "morn"); put("evening", "eve");
+        put("always", "ever"); put("never", "ne'er"); put("forever", "for evermore");
+        put("later", "anon"); put("immediately", "forthwith"); put("finally", "at long last");
+
+        // little words
+        put("between", "betwixt"); put("among", "amongst"); put("while", "whilst");
+        put("near", "nigh"); put("over", "o'er"); put("even", "e'en");
+        put("kinda", "somewhat"); put("sorta", "somewhat"); put("almost", "well-nigh");
+        put("also", "moreover"); put("but", "yet"); put("because", "for"); put("cuz", "for");
+        put("bc", "for"); put("probably", "belike");
+        put("definitely", "assuredly"); put("obviously", "plainly"); put("actually", "in truth");
+        put("literally", "in very truth"); put("seriously", "in sooth"); put("honestly", "in good faith");
+        put("whatever", "whatsoever"); put("someday", "one fine day");
+
+        // greetings & reactions
+        put("yo", "ho there"); put("howdy", "well met"); put("welcome", "well met");
+        put("yay", "huzzah"); put("hooray", "huzzah"); put("woohoo", "huzzah");
+        put("ugh", "fie"); put("eww", "fie"); put("ew", "fie");
+        put("damn", "a pox upon it"); put("dang", "a pox upon it"); put("darn", "a pox upon it");
+        put("oops", "alack"); put("ouch", "alas"); put("ow", "alas");
+        put("haha", "ha, 'tis most droll"); put("hahaha", "ha, 'tis most droll");
+        put("lmfao", "ha, 'tis most droll"); put("rofl", "ha, 'tis most droll"); put("xd", "ha, 'tis most droll");
+
+        // people
+        put("people", "folk"); put("person", "soul"); put("everyone's", "all are");
+        put("guy", "fellow"); put("buddy", "good fellow"); put("pal", "good fellow");
+        put("homie", "trusted companion"); put("bestie", "dearest companion"); put("bff", "dearest companion");
+        put("friends", "companions"); put("fam", "kinsfolk"); put("sis", "sister");
+        put("woman", "lady"); put("women", "ladies"); put("girls", "maidens"); put("boys", "lads");
+        put("baby", "babe"); put("boyfriend", "suitor"); put("girlfriend", "beloved lady");
+        put("teacher", "schoolmaster"); put("doctor", "physician"); put("police", "the watch");
+        put("cops", "the watch"); put("boss", "liege lord"); put("stranger", "wayfarer");
+        put("liar", "deceiver"); put("cheater", "cheating knave"); put("hacker", "foul sorcerer");
+        put("haters", "ill-wishers"); put("hater", "ill-wisher"); put("simp", "lovesick fool");
+
+        // insults
+        put("jerk", "scoundrel"); put("dummy", "dullard"); put("moron", "dullard");
+        put("clown", "fool"); put("coward", "craven"); put("nerd", "bookish scholar");
+        put("weirdo", "strange fellow"); put("trash", "rubbish most foul");
+
+        // describing words
+        put("smart", "wise"); put("funny", "droll"); put("weird", "passing strange");
+        put("strange", "passing strange"); put("boring", "most tedious"); put("nice", "most agreeable");
+        put("terrible", "most dreadful"); put("awful", "most dreadful"); put("horrible", "most dreadful");
+        put("gross", "most foul"); put("disgusting", "most loathsome"); put("cute", "comely");
+        put("big", "mighty"); put("huge", "most mighty"); put("small", "wee"); put("tiny", "wee");
+        put("hungry", "famished"); put("thirsty", "parched"); put("sick", "ailing");
+        put("excited", "much stirred"); put("bored", "wearied"); put("lonely", "forlorn");
+        put("upset", "sore troubled"); put("confused", "bewildered"); put("surprised", "astonished");
+        put("lucky", "fortunate"); put("brave", "valiant"); put("strong", "stalwart");
+        put("evil", "wicked"); put("crazy", "moonstruck"); put("insane", "moonstruck");
+        put("fake", "counterfeit"); put("rude", "churlish"); put("lazy", "slothful");
+        put("drunk", "in his cups"); put("broke", "penniless"); put("busy", "much occupied");
+
+        // slang, gaming & streaming
+        put("gg", "well fought"); put("ggs", "well fought"); put("afk", "away from mine post");
+        put("op", "o'ermighty"); put("nerf", "weaken"); put("nerfed", "weakened");
+        put("buff", "strengthen"); put("buffed", "strengthened"); put("lag", "sluggishness");
+        put("lagging", "most sluggish"); put("laggy", "most sluggish");
+        put("hacks", "dark sorcery"); put("hacking", "dark sorcery"); put("hacked", "bewitched");
+        put("respawn", "rise again"); put("headshot", "a blow to the skull"); put("clutch", "deliverance");
+        put("sus", "suspicious"); put("ez", "with ease"); put("rizz", "charm"); put("lowkey", "in secret");
+        put("highkey", "openly"); put("vibe", "spirit"); put("vibes", "spirits");
+        put("slaps", "is most excellent"); put("mid", "middling"); put("based", "most wise");
+        put("cringe", "most unseemly"); put("yeet", "hurl"); put("salty", "embittered");
+        put("toxic", "venomous"); put("bet", "agreed"); put("ong", "on mine oath");
+        put("istg", "I swear it"); put("smh", "I shake my head in sorrow"); put("tho", "though");
+        put("subscribe", "pledge thy loyalty"); put("subscribed", "pledged loyalty");
+        put("video", "moving picture"); put("videos", "moving pictures");
+        put("viewers", "onlookers"); put("donation", "gift of coin"); put("donate", "bestow coin");
+        put("clip", "fragment"); put("emote", "sigil");
+
+        // things
+        put("phone", "talking-glass"); put("internet", "great web of the realm");
+        put("computer", "thinking-engine"); put("pc", "thinking-engine"); put("wifi", "invisible ether");
+        put("car", "carriage"); put("cars", "carriages"); put("school", "academy");
+        put("homework", "scholarly toil"); put("job", "trade"); put("room", "chamber");
+        put("bathroom", "privy"); put("toilet", "privy"); put("dollars", "gold pieces");
+        put("bucks", "silver pieces"); put("pizza", "flatbread of Napoli"); put("burger", "meat-cake");
+        put("snacks", "morsels"); put("snack", "morsel"); put("soda", "fizzing tonic");
+        put("coffee", "black brew"); put("drink", "quaff"); put("drinks", "quaffs");
+        put("weapon", "blade"); put("gun", "fire-iron"); put("guns", "fire-irons");
+        put("dog", "hound"); put("dogs", "hounds"); put("cat", "mouser"); put("cats", "mousers");
+
+        // doing words
+        put("want", "desire"); put("wants", "desires"); put("wanted", "desired");
+        put("help", "aid"); put("helped", "aided"); put("listen", "hearken");
+        put("understand", "comprehend"); put("understood", "comprehended");
+        put("start", "commence"); put("started", "commenced"); put("begin", "commence");
+        put("stop", "cease"); put("stopped", "ceased"); put("wait", "tarry");
+        put("try", "endeavour"); put("tried", "endeavoured"); put("trying", "endeavouring");
+        put("sleep", "slumber"); put("sleeping", "slumbering"); put("slept", "slumbered");
+        put("eat", "feast"); put("eating", "feasting"); put("ate", "feasted");
+        put("cry", "weep"); put("crying", "weeping"); put("cried", "wept");
+        put("hit", "smite"); put("punch", "smite"); put("punched", "smote");
+        put("steal", "purloin"); put("stole", "purloined"); put("stolen", "purloined");
+        put("buy", "purchase"); put("bought", "purchased"); put("promise", "swear");
+        put("lying", "speaking falsely"); put("cheat", "deceive"); put("cheating", "deceiving");
+        put("talking", "conversing"); put("spoke", "spake"); put("hurry", "make haste");
+        put("leaving", "departing");
+        put("chill", "rest"); put("relax", "take thine ease");
+        put("texted", "sent a missive"); put("message", "missive"); put("messages", "missives");
+        put("call", "summon"); put("called", "summoned"); put("slay", "triumph most gloriously");
     }
     private static void put(String k, String v) { WORDS.put(k, v); }
 
@@ -191,6 +392,13 @@ public final class OldeTranslator {
                 {"come", "comest"}, {"feel", "feelest"}, {"look", "lookest"}, {"mean", "meanest"},
                 {"talk", "talkest"}, {"seem", "seemest"}, {"win", "winnest"}, {"lose", "losest"},
                 {"stream", "streamest"}, {"watch", "watchest"}, {"believe", "believest"},
+                {"desire", "desirest"}, {"aid", "aidest"}, {"behold", "beholdest"},
+                {"hearken", "hearkenest"}, {"comprehend", "comprehendest"}, {"tarry", "tarriest"},
+                {"cease", "ceasest"}, {"commence", "commencest"}, {"endeavour", "endeavourest"},
+                {"slumber", "slumberest"}, {"quaff", "quaffest"}, {"weep", "weepest"},
+                {"smite", "smitest"}, {"feast", "feastest"}, {"purchase", "purchasest"},
+                {"summon", "summonest"}, {"swear", "swearest"}, {"deceive", "deceivest"},
+                {"converse", "conversest"}, {"remember", "rememberest"}, {"understand", "comprehendest"},
         };
         for (String[] p : v) THOU_VERBS.put(p[0], p[1]);
     }
@@ -231,13 +439,16 @@ public final class OldeTranslator {
         }
     }
 
+    private static final char PROTECT_START = '\u0001';
+    private static final char PROTECT_END = '\u0002';
+    private static final Pattern MOST_MOST = Pattern.compile("\\b(so|most|very)([ \\t]+)(most)\\b", Pattern.CASE_INSENSITIVE);
     private static final Pattern WORD = Pattern.compile("[A-Za-z']+");
-    private static final Pattern THOU_VERB = Pattern.compile("\\b(thou)([ \\t]+)([A-Za-z]+)\\b", Pattern.CASE_INSENSITIVE);
+    private static final Pattern THOU_VERB = Pattern.compile("\\b(thou)([ \\t\u0001\u0002]+)([A-Za-z]+)\\b", Pattern.CASE_INSENSITIVE);
     private static final Pattern THIRD_PERSON = Pattern.compile(
             "\\b(he|she|it|who|everyone|everybody|someone|somebody|nobody|none)([ \\t]+)([A-Za-z]+s)\\b",
             Pattern.CASE_INSENSITIVE);
     private static final Pattern ALREADY_DRAMATIC = Pattern.compile(
-            "^(hark|hail|lo|zounds|verily|forsooth|by my troth|good morrow|good e'en|prithee)\\b",
+            "^(hark|hail|lo|zounds|verily|forsooth|by my troth|good morrow|good e'en|prithee|alas|alack|huzzah|fie|well met|ho there|a pox)\\b",
             Pattern.CASE_INSENSITIVE);
     private static final Pattern LONE_I = Pattern.compile("(?<![A-Za-z'])i(?![A-Za-z])");
 
@@ -260,6 +471,8 @@ public final class OldeTranslator {
         t = conjugateThou(t);
         t = conjugateThirdPerson(t);
         t = LONE_I.matcher(t).replaceAll("I");
+        t = t.replace(String.valueOf(PROTECT_START), "").replace(String.valueOf(PROTECT_END), "");
+        t = MOST_MOST.matcher(t).replaceAll("$3");
         if (flowery) t = flourish(t, rnd);
         return capitalizeSentences(t);
     }
@@ -267,7 +480,8 @@ public final class OldeTranslator {
     private static String replaceKeepingCase(String text, Pattern p, String replacement) {
         Matcher m = p.matcher(text);
         StringBuffer sb = new StringBuffer();
-        while (m.find()) m.appendReplacement(sb, Matcher.quoteReplacement(matchCase(m.group(), replacement)));
+        while (m.find()) m.appendReplacement(sb, Matcher.quoteReplacement(
+                PROTECT_START + matchCase(m.group(), replacement) + PROTECT_END));
         m.appendTail(sb);
         return sb.toString();
     }
@@ -276,6 +490,14 @@ public final class OldeTranslator {
         Matcher m = WORD.matcher(text);
         List<int[]> spans = new ArrayList<>();
         while (m.find()) spans.add(new int[]{m.start(), m.end()});
+        boolean[] prot = new boolean[text.length() + 1];
+        boolean inside = false;
+        for (int i = 0; i < text.length(); i++) {
+            char c = text.charAt(i);
+            if (c == PROTECT_START) inside = true;
+            else if (c == PROTECT_END) inside = false;
+            prot[i] = inside;
+        }
 
         // First pass: plain swaps (so "my"/"your" can look at the already-swapped next word).
         String[] reps = new String[spans.size()];
@@ -284,7 +506,9 @@ public final class OldeTranslator {
             String word = text.substring(spans.get(i)[0], spans.get(i)[1]);
             String lower = word.toLowerCase();
             String rep = null;
-            if (lower.equals("you") || lower.equals("u") || lower.equals("ya")) {
+            if (prot[spans.get(i)[0]]) {
+                rep = null;
+            } else if (lower.equals("you") || lower.equals("u") || lower.equals("ya")) {
                 rep = THEE_AFTER.contains(prev) ? "thee" : "thou";
             } else if (lower.equals("yall") || lower.equals("y'all")) {
                 rep = "all of ye";
@@ -298,7 +522,7 @@ public final class OldeTranslator {
         for (int i = 0; i < spans.size(); i++) {
             String word = text.substring(spans.get(i)[0], spans.get(i)[1]);
             String lower = word.toLowerCase();
-            if (!lower.equals("my") && !lower.equals("your")) continue;
+            if (prot[spans.get(i)[0]] || (!lower.equals("my") && !lower.equals("your"))) continue;
             String next = i + 1 < reps.length ? reps[i + 1].toLowerCase() : "";
             boolean nextVowel = !next.isEmpty() && "aeiouh".indexOf(next.charAt(0)) >= 0 && !next.startsWith("u");
             String rep = lower.equals("my") ? (nextVowel ? "mine" : "my") : (nextVowel ? "thine" : "thy");
@@ -321,11 +545,25 @@ public final class OldeTranslator {
         while (m.find()) {
             String verb = m.group(3);
             String rep = THOU_VERBS.get(verb.toLowerCase());
+            if (afterHelperVerb(text, m.start())) rep = null;
             String result = m.group(1) + m.group(2) + (rep == null ? verb : matchCase(verb, rep));
             m.appendReplacement(sb, Matcher.quoteReplacement(result));
         }
         m.appendTail(sb);
         return sb.toString();
+    }
+
+    private static final Pattern LAST_WORD = Pattern.compile("([A-Za-z']+)[^A-Za-z']*$");
+
+    /** True for "canst thou ...", "dost thou ...", "art thou ..." where the next verb stays plain. */
+    private static boolean afterHelperVerb(String text, int thouStart) {
+        Matcher w = LAST_WORD.matcher(text.substring(Math.max(0, thouStart - 30), thouStart));
+        if (!w.find()) return false;
+        String prev = w.group(1).toLowerCase();
+        if (!text.substring(thouStart - (w.end() - w.end(1)) , thouStart).trim()
+                .replace(String.valueOf(PROTECT_START), "").replace(String.valueOf(PROTECT_END), "").isEmpty()) return false;
+        return prev.endsWith("st") || prev.equals("art") || prev.equals("wert")
+                || prev.equals("shalt") || prev.equals("wilt");
     }
 
     private static String conjugateThirdPerson(String text) {
